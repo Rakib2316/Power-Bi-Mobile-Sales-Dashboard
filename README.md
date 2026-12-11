@@ -1,4 +1,4 @@
-# 📱 Mobile Sales Performance Dashboard | Power BI
+# 📱 Mobile Sales Performance Dashboard 
 
 ## 📌 Project Overview
 
@@ -87,7 +87,7 @@ The page provides an overview of the company's overall sales performance and mon
 - Reset and Page Navigation
 
 ### 2. Customer & Product Analysis
-![Business Insights Dashboard][(https://your-image-url.com/dashboard.png)](https://github.com/Rakib2316/Power-Bi-Mobile-Sales-Dashboard/blob/main/Screenshot%202026-12-11%20222208.png)
+[![Business Insights Dashboard](https://your-image-url.com/dashboard.png)](https://github.com/Rakib2316/Power-Bi-Mobile-Sales-Dashboard/blob/main/Screenshot%202026-12-11%20222208.png)
 
 
 The second page focuses on customer purchasing behavior, product performance, and transaction analysis.
@@ -109,8 +109,7 @@ The second page focuses on customer purchasing behavior, product performance, an
 - Reset and Page Navigation
 
 ### 3. Business Insights & Recommendations
-![Business Insights Dashboard][(https://your-image-url.com/dashboard.png)](https://github.com/Rakib2316/Power-Bi-Mobile-Sales-Dashboard/blob/main/Screenshot%202026-12-11%20222219.png)
-
+[![Business Insights Dashboard](https://your-image-url.com/dashboard.png)](https://github.com/Rakib2316/Power-Bi-Mobile-Sales-Dashboard/blob/main/Screenshot%202026-12-11%20222219.png)
 The last page presents the key findings from the analysis and translates dashboard results into meaningful business insights.
 
 
