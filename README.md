@@ -87,7 +87,7 @@ The page provides an overview of the company's overall sales performance and mon
 - Reset and Page Navigation
 
 ### 2. Customer & Product Analysis
-
+![Business Insights Dashboard][(https://your-image-url.com/dashboard.png)](https://github.com/Rakib2316/Power-Bi-Mobile-Sales-Dashboard/blob/main/Screenshot%202026-12-11%20222208.png)
 
 
 The second page focuses on customer purchasing behavior, product performance, and transaction analysis.
@@ -109,8 +109,9 @@ The second page focuses on customer purchasing behavior, product performance, an
 - Reset and Page Navigation
 
 ### 3. Business Insights & Recommendations
+![Business Insights Dashboard][(https://your-image-url.com/dashboard.png)](https://github.com/Rakib2316/Power-Bi-Mobile-Sales-Dashboard/blob/main/Screenshot%202026-12-11%20222219.png)
 
-The Story page presents the key findings from the analysis and translates dashboard results into meaningful business insights.
+The last page presents the key findings from the analysis and translates dashboard results into meaningful business insights.
 
 
 ## 📚 What I Learned
@@ -136,5 +137,14 @@ The insights generated can help businesses identify growth opportunities, optimi
 
 ---
 
-**#PowerBI #DataAnalytics #DashboardDevelopment #DataVisualization #PowerQuery #DAX #BusinessIntelligence #SalesAnalytics #DataAnalystPortfolio**
+## 👨‍💻 Author
+
+**Md Jahidul Islam Rakib**
+
+B.Sc. in Computer Science & Engineering
+
+Aspiring Data Analyst | SQL | Excel | Power BI | Python
+
+- **GitHub:** [Visit My GitHub Profile](https://github.com/Rakib2316?tab=repositories)
+- **LinkedIn:** [Connect with Me on LinkedIn](https://www.linkedin.com/in/md-jahidul-islam-rakib-67093336b/)
 
