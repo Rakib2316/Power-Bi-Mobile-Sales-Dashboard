@@ -58,10 +58,10 @@ The project uses a raw mobile sales dataset containing transaction-level informa
 ## 📊 Dashboard Pages
 
 ### 1. Sales Performance Overview
+![[Business Insights Dashboard](https://your-image-url.com/dashboard.png)](https://github.com/Rakib2316/Power-Bi-Mobile-Sales-Dashboard/blob/main/Screenshot%202026-12-11%20222158.png)
 
 
-
-The Home page provides an overview of the company's overall sales performance and monthly sales trends.
+The page provides an overview of the company's overall sales performance and monthly sales trends.
 
 **Key KPIs:**
 
